@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow-x: hidden;
+  transition: background-color 0.4s ease, color 0.3s ease;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a2e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #6366f1;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ec4899;
+}
+
+/* ---- Light Mode ---- */
+body.light-mode {
+  background: #b7b7cc;
+  color: #1a1a2e;
+}
+
+body.light-mode ::-webkit-scrollbar-track {
+  background: #e8e8ff;
+}
+
+body.light-mode #hero,
+body.light-mode #about,
+body.light-mode #skills,
+body.light-mode #projects,
+body.light-mode #contact,
+body.light-mode .hero,
+body.light-mode .section {
+  background: linear-gradient(180deg, #f0f0ff 0%, #e8e8ff 100%);
+}
+
+body.light-mode .project-card,
+body.light-mode .skill-category,
+body.light-mode .about-card {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: rgba(99, 102, 241, 0.2);
+  box-shadow: 0 4px 20px rgba(99, 102, 241, 0.1);
+}
+
+body.light-mode .skill-content {
+  background: rgba(99, 102, 241, 0.05);
+  border-color: rgba(99, 102, 241, 0.15);
+}
+
+body.light-mode .card-title,
+body.light-mode .category-title,
+body.light-mode .skill-name,
+body.light-mode .about-text,
+body.light-mode .hero-title {
+  color: #1a1a2e;
+}
+
+body.light-mode .card-description,
+body.light-mode .hero-subtitle {
+  color: rgba(0, 0, 0, 0.6);
+}
+
+body.light-mode .tag {
+  background: rgba(99, 102, 241, 0.1);
+  color: #4f46e5;
+}
+
+body.light-mode .btn-secondary {
+  color: #1a1a2e;
+  border-color: rgba(99, 102, 241, 0.4);
+}
+
+body.light-mode .section-label {
+  color: #4f46e5;
+}
+
+/* ყველა ელემენტს smooth transition */
+body.light-mode * {
+  transition: background-color 0.4s ease,
+              color 0.3s ease,
+              border-color 0.3s ease,
+              box-shadow 0.3s ease;
+}
